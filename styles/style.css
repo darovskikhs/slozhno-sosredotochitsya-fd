@@ -325,6 +325,10 @@
     align-self: start;
   }
 
+  .header__description {
+    width: 491px;
+  }
+
   .header__theme-menu-list {
     flex-direction: row;
   }
