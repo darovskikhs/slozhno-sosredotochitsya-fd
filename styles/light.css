@@ -5,8 +5,65 @@
 */
 
 :root.theme-light {
-  /* сохраните этот селектор в приведённом виде.
-    Так стили написанные ниже будут иметь больший вес,
-    чем стили в медиазапросе предпочтений пользователя
-  */
+  --main-color: #353430;
+  --accent-color: #ff8dcb;
+  --second-accent-color: #ffc2e6;
+  --bg-color: #fff1f7;
+  --cover-image: url(../images/cover-image-light.png);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --main-color: #353430;
+    --accent-color: #ff8dcb;
+    --second-accent-color: #ffc2e6;
+    --bg-color: #fff1f7;
+    --cover-image: url(../images/cover-image-light.png);
+  }
+}
+
+.header__decorative-rec {
+  display: none;
+}
+
+.decorated-zone::before,
+.decorated-zone::after {
+  border: 1px solid var(--main-color, #353430);
+}
+
+.decorated-zone::before {
+  border-top: none;
+  border-right: none;
+}
+
+.decorated-zone::after {
+  border-bottom: none;
+  border-left: none;
+}
+
+.header__theme-menu-button {
+  border: none;
+  background-color: transparent;
+  color: var(--main-color, #353430);
+}
+
+.header__theme-menu-button:disabled {
+  outline: 1px solid var(--main-color, #353430);
+}
+
+.header__theme-menu-button:hover {
+  outline: 1px solid rgba(53, 52, 48, 0.4);
+
+}
+
+.header__theme-menu-button:focus {
+  outline: none;
+  border-bottom: 1px solid var(--main-color, #353430)
+}
+
+.content__title,
+.title-decor,
+.content__extra-info,
+.content__image-title {
+  color: var(--main-color, #353430);
 }
