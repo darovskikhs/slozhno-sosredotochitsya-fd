@@ -8,6 +8,6 @@
   --accent-color: #ff0070;
   --second-accent-color: #db00ff;
   --bg-color: #000028;
-  --main-font: "IBM Plex mono", sans-serif;
+  --main-font: "IBM Plex mono", monospace;
   --cover-image: url(../images/cover-image-dark.png);
 }
